@@ -1,4 +1,4 @@
-[README (1).md](https://github.com/user-attachments/files/29915419/README.1.md)
+
 # firstmovr
 
 **Relocation intelligence, automated.** firstmovr scans **171+ housing sources across 30+ cities in 13 European countries** every 60 seconds, matches listings to renters (or relocating employees) in real time, and closes the loop with instant alerts and AI-drafted applications.
